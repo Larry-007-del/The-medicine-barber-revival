@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "owner": "henry33y",
+    "name": "medicinebarber",
+    "slug": "medicinebarber",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "medicinebarber",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.henry.medicinebarber",
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": false
+    },
+    "extra": {
+      "EXPO_PUBLIC_SUPABASE_URL": "https://tjaegrdfdnsspvairqls.supabase.co",
+      "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRqYWVncmRmZG5zc3B2YWlycWxzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQzNjQwODMsImV4cCI6MjA3OTk0MDA4M30.klXsA1oYSuCe81Tl1hYh92DqxKQRsLLyOuhQPTGCcg0",
+      "router": {},
+      "eas": {
+        "projectId": "ce9b4d45-e941-4f54-be63-4dc5126795d0"
+      }
+    }
+  }
+}
